@@ -8,8 +8,8 @@ body {
 }
 
 nav {
-  background-color: #f3f6fb;
-  border-bottom: 1px solid #d8e0ef;
+  background-color: #dfdfdf;
+  border-bottom: 1px solid #f0f0f0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -17,8 +17,8 @@ nav {
 }
 
 footer {
-  background-color: #f3f6fb;
-  border-top: 1px solid #d8e0ef;
+  background-color: #dfdfdf;
+  border-top: 1px solid #f0f0f0;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -28,7 +28,7 @@ footer {
 /*===========  Splash Page  ===========*/
 
 header {
-  background: #eef4ff;
+  background: #a60a04;
   border-bottom: 1px solid #dbe6ff;
   text-align: center;
   padding: 28px 20px;
@@ -38,7 +38,7 @@ header h1 {
   font-family: Montserrat, Inter, Arial, sans-serif;
   font-weight: 700;
   font-size: 2.1rem;
-  color: #0d3e86;
+  color: #f6f7f8;
   margin: 0 0 10px 0;
 }
 
@@ -47,20 +47,20 @@ header img {
   width: 140px;
   height: auto;
   border-radius: 10px;
-  border: 3px solid #c2d7ff;
+  border: 3px solid #00040a;
   display: block;
   margin: 8px auto 10px;
 }
 
 .address {
   margin: 6px 0;
-  color: #363636;
+  color: #f3eeee;
   font-size: 0.95rem;
 }
 
 .tagline {
   margin: 4px 0 0;
-  color: #4b4b4b;
+  color: #070101;
   font-style: italic;
 }
 
@@ -70,16 +70,17 @@ hr {
   margin: 18px auto 0;
   max-width: 720px;
   border: none;
-  border-top: 1px solid #dbe6ff;
+  border-top: 1px solid #030813a7;
 }
 
 section {
   padding: 18px 20px;
+  background-color: #b96b6b75;
 }
 
 section h3 {
   font-family: Montserrat, Inter, Arial, sans-serif;
-  color: #0f5c2b;
+  color: #d63131;
   margin: 0 0 10px 0;
 }
 
@@ -117,8 +118,8 @@ section a:hover { text-decoration: underline; color: #0d3e86; }
 }
 
 .card {
-  background: #fff;
-  border: 1px solid #e4e7ee;
+  background: #08020280;
+  border: 1px solid #01050e;
   border-radius: 12px;
   box-shadow: 0 2px 8px rgba(16, 24, 40, 0.06);
   padding: 12px;
@@ -151,6 +152,6 @@ textarea {
   width: 100%;
   padding: 10px 12px;
   border-radius: 8px;
-  border: 1px solid #ced4e2;
+  border: 1px solid #c13a3a;
   outline: none;
 }
